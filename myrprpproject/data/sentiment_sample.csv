@@ -1,0 +1,57 @@
+﻿Text,sentiment,Timestamp,User,Platform,Hashtags,Retweets,Likes,Country,Year,Month,Day,Hour
+ Enjoying a beautiful day at the park!              , Positive  ,15-01-2023 12:30, User123      , Twitter  , #Nature #Park                            ,15,30, USA      ,2023,1,15,12
+Terrible traffic ruined my morning., Negative  ,15-01-2023 08:45, CommuterX    , Twitter  , #Traffic #Morning                        ,5,10, Canada   ,2023,1,15,8
+Political discussions are becoming toxic., Negative  ,17-01-2023 08:00, DebateTalk   , Twitter  , #Politics #Debate                       ,30,60, USA      ,2023,1,17,8
+ Technology is changing the way we live.            , Neutral   ,19-01-2023 09:45, TechEnthusiast, Twitter  , #Tech #Innovation                       ,15,30, India    ,2023,1,19,9
+ Attending a virtual conference on AI.              , Neutral   ,20-01-2023 11:30, TechConference, Facebook , #AI #TechConference                     ,25,50,USA,2023,1,20,11
+ Feeling optimistic about the week ahead.           , Positive  ,31-01-2023 16:20, OptimisticMindset, Twitter  , #Optimism #NewWeek                     ,15,30, Canada   ,2023,1,31,16
+ Starting a new fitness challenge tomorrow!   , Positive  ,31-01-2023 16:20, FitnessChallenge, Facebook , #FitnessChallenge #NewBeginnings       ,22,45, UK         ,2023,2,1,8
+ Sunday bike ride through scenic trails.           , Positive  ,31-01-2023 16:20, BikeExplorer  , Instagram , #BikeRide #ScenicTrails                ,18,35, USA     ,2023,2,1,13
+ Can't believe the injustice happening in our society., Anger        ,13-02-2023 10:00, SocialJustice   , Twitter  , #Injustice #Angry                            ,20,40, Canada     ,2023,2,11,9
+ Feeling a sense of fear after watching a thriller movie. , Fear         ,13-02-2023 10:00, ThrillerFan     , Instagram , #Fear #ThrillerMovie                         ,15,30, USA          ,2023,2,11,21
+ Heartbroken after hearing the news about a natural disaster. , Sadness      ,13-02-2023 10:00, EmpathyFirst    , Facebook , #Sadness #NaturalDisaster                    ,25,50, India      ,2023,2,12,14
+ The state of the world's environment is just disgusting. , Disgust      ,13-02-2023 10:00, EcoAwareness    , Twitter  , #Disgust #Environment                        ,18,35, UK         ,2023,2,12,18
+ Pure happiness: celebrating a loved one's achievement! , Happiness    ,13-02-2023 10:00, ProudFriend     , Instagram , #Happiness #Celebration                   ,30,60, USA ,2023,2,13,10
+" Laughter is the best medicine, enjoying a comedy show. ", Joy          ,13-02-2023 19:30, ComedyFan       , Facebook , #Joy #ComedyShow                             ,22,45, Canada    ,2023,2,13,19
+ Sharing love and positive vibes with everyone!   , Love         ,14-02-2023 08:30, LoveSpreader    , Twitter  , #Love #SpreadLove                            ,15,30, Australia  ,2023,2,14,8
+ An amusing incident brightened up my day!               , Amusement    ,14-02-2023 14:20, AmusedSoul      , Instagram , #Amusement #FunTimes                         ,18,35, UK           ,2023,2,14,14
+ Enjoying a quiet evening with a book and some tea.      , Enjoyment    ,14-02-2023 19:45, BookLoverAgain  , Facebook , #Enjoyment #BookTime                         ,25,50, Canada       ,2023,2,14,19
+ Admiring the beauty of nature during a peaceful hike.   , Admiration   ,15-02-2023 11:30, NatureAdmirer   , Twitter  , #Admiration #Nature                         ,20,40, USA       ,2023,2,15,11
+ Sending affectionate vibes to all my followers!          , Affection    ,15-02-2023 16:00, AffectionSender , Instagram , #Affection #PositiveVibes                   ,15,30,USA,2023,2,15,16
+ Experiencing awe at the breathtaking sunset.            , Awe          ,15-02-2023 20:30, AweStruck       , Facebook , #Awe #Breathtaking                          ,22,45, Australia   ,2023,2,15,20
+ Disappointed with the service at a local restaurant.    , Disappointed ,16-02-2023 09:00, FoodieGoneWrong , Twitter  , #Disappointed #BadService                   ,18,35, India      ,2023,2,16,9
+ A surprise gift from a friend made my day!              , Surprise     ,16-02-2023 14:45, HappySurprise   , Instagram , #Surprise #Gift                              ,25,50, USA          ,2023,2,16,14
+ Finding acceptance in the midset of life's challenges.   , Acceptance   ,16-02-2023 18:20, AcceptanceSeeker, Facebook , #Acceptance #Challenges                     ,15,30, Canada     ,2023,2,16,18
+ Overflowing with adoration for my adorable pet!   , Adoration    ,17-02-2023 10:45, PetAdorer       , Twitter  , #Adoration #PetLove                         ,22,45, UK        ,2023,2,17,10
+ Anticipating a thrilling adventure in the coming weeks. , Anticipation ,17-02-2023 07:30, AdventureAwaits  , Instagram , #Anticipation #Adventure                    ,20,40,USA,2023,2,17,7
+ A bitter experience turned into a valuable lesson.      , Bitter       ,17-02-2023 15:00, LearnFromBitter , Facebook , #BitterLesson #Growth                      ,18,35, USA       ,2023,2,17,15
+ Finding calmness in the midst of a busy day.            , Calmness     ,18-02-2023 09:30, ZenMaster       , Twitter  , #Calmness #PeacefulMind                    ,15,30, India     ,2023,2,18,9
+ Confusion clouds my mind as I navigate through decisions., Confusion    ,18-02-2023 14:20, ConfusedMind    , Instagram , #Confusion #DecisionMaking                 ,25,50, UK   ,2023,2,18,14
+ Excitement building up for the upcoming vacation!       , Excitement   ,18-02-2023 18:45, VacationDreamer , Facebook , #Excitement #TravelPlans                   ,22,45, Canada    ,2023,2,18,18
+ Kindness witnessed today restored my faith in humanity. , Kind         ,19-02-2023 11:30, KindnessPrevails, Twitter  , #Kindness #Humanity                        ,20,40, USA       ,2023,2,19,11
+ Pride in achieving a personal milestone.               , Pride        ,19-02-2023 16:00, PersonalAchiever, Instagram , #Pride #Milestone                           ,30,60, Australia    ,2023,2,19,16
+ A moment of shame for not standing up against injustice. , Shame        ,19-02-2023 19:45, ReflectiveSelf  , Facebook , #Shame #Injustice                           ,15,30, India      ,2023,2,19,19
+ Fuming with anger after a heated argument.            , Anger        ,20-02-2023 09:30, AngryDebater    , Twitter  , #Anger #Argument                             ,20,40, Canada     ,2023,2,20,9
+ The fear of the unknown is keeping me up at night.    , Fear         ,20-02-2023 21:15, FearfulDreamer  , Instagram , #Fear #Unknown                               ,15,30, USA          ,2023,2,20,21
+ Heartfelt sadness after bidding farewell to a dear friend. , Sadness      ,21-02-2023 14:45, FarewellHeart   , Facebook , #Sadness #Farewell                          ,25,50, India      ,2023,2,21,14
+ The state of corruption in our society is utterly disgusting. , Disgust      ,21-02-2023 18:20, AntiCorruption  , Twitter  , #Disgust #Corruption                         ,18,35, UK         ,2023,2,21,18
+ Overflowing happiness: welcoming a new family member!  , Happiness    ,22-02-2023 10:00, NewParentJoy    , Instagram , #Happiness #NewFamilyMember                 ,30,60, UK           ,2023,2,22,10
+ Laughter is the key to joy attending a stand-up comedy show. , Joy          ,22-02-2023 19:30, StandUpFan      , Facebook , #Joy #StandUpComedy                         ,22,45, Canada    ,2023,2,22,19
+ Sending love to all my followers on this beautiful day! â¤ï¸ , Love         ,23-02-2023 08:30, LoveSender      , Twitter  , #Love #SpreadLove                            ,15,30, Australia  ,2023,2,23,8
+ Amused by the antics of my petal it's pure amusement!      , Amusement    ,23-02-2023 14:20, PetAmuser       , Instagram , #Amusement #PetAntics                       ,18,35, UK           ,2023,2,23,14
+ Enjoying every moment of this tripal pure enjoyment!      , Enjoyment    ,23-02-2023 19:45, TravelExplorer  , Facebook , #Enjoyment #Travel                           ,25,50, USA ,2023,2,23,19
+ Admiring the dedication of volunteers at a local charity. , Admiration   ,24-02-2023 11:30, CharityAdmirer  , Twitter  , #Admiration #Volunteers                     ,20,40, USA        ,2023,2,24,11
+ Sending affectionate vibes to friends and family.        , Affection    ,24-02-2023 16:00, FamilyLover     , Instagram , #Affection #FamilyLove                      ,15,30,USA,2023,2,24,16
+ Awe-struck by the beauty of the night sky.               , Awe          ,24-02-2023 20:30, Stargazer       , Facebook , #Awe #StarryNight                        ,22,45, Australia ,2023,2,24,20
+ Disappointed with the lack of progress in a personal project. , Disappointed ,25-02-2023 09:00, ProjectStruggle , Twitter  , #Disappointed #Project                     ,18,35, India      ,2023,2,25,9
+ A surprise visit from an old friend brought tears of joy. , Surprise     ,25-02-2023 14:45, JoyfulReunion   , Instagram , #Surprise #OldFriends                       ,25,50, USA          ,2023,2,25,14
+ Embracing acceptance of life's ups and downs.           , Acceptance   ,25-02-2023 18:20, LifeAcceptance  , Facebook , #Acceptance #LifeJourney                   ,15,30, Canada     ,2023,2,25,18
+ Overflowing adoration for a cute rescue puppy!     , Adoration    ,26-02-2023 10:45, PuppyAdmirer    , Twitter  , #Adoration #PuppyLove                       ,22,45, UK         ,2023,2,26,10
+ Anticipating the release of a much-awaited movie.       , Anticipation ,26-02-2023 07:30, MovieBuff2      , Instagram , #Anticipation #MovieRelease                 ,20,40, Australia    ,2023,2,26,7
+ Bitter experience at the customer service department.   , Bitter       ,26-02-2023 15:00, CustomerWoes    , Facebook , #BitterExperience #CustomerService         ,18,35, USA       ,2023,2,26,15
+ Finding calmness amidst the chaos of daily life.        , Calmness     ,27-02-2023 09:30, CalmSoul        , Twitter  , #Calmness #InnerPeace                      ,15,30, India     ,2023,2,27,9
+ Confusion reigns as I try to make sense of recent events., Confusion    ,27-02-2023 14:20, ConfusedMind2   , Instagram , #Confusion #MakingSense                    ,25,50, UK   ,2023,2,27,14
+ Excitement building up for a surprise birthday party.   , Excitement   ,27-02-2023 18:45, BirthdayExcite  , Facebook , #Excitement #SurpriseParty                 ,22,45, Canada ,2023,2,27,18
+ Witnessed an act of kindness that made my day.          , Kind         ,28-02-2023 11:30, KindnessObserver, Twitter  , #Kindness #ActsOfKindness                  ,20,40, USA       ,2023,2,28,11
+ Pride in completing a challenging fitness challenge.    , Pride        ,28-02-2023 16:00, FitAchiever     , Instagram , #Pride #FitnessChallengeCompleted          ,30,60, UK            ,2023,2,28,16
+ A moment of shame for not speaking up against injustice., Shame        ,28-02-2023 19:45, ReflectiveSelf2 , Facebook , #Shame #Injustice                           ,15,30, India     ,2023,2,28,19
